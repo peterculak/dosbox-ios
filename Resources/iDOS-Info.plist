@@ -19,7 +19,7 @@
 			<string>Owner</string>
 			<key>LSItemContentTypes</key>
 			<array>
-				<string>io.turley.ndos-package</string>
+				<string>com.peter2.ndos-package</string>
 			</array>
 			<key>LSTypeIsPackage</key>
 			<true/>
@@ -125,7 +125,7 @@
 			<key>UTTypeIconFiles</key>
 			<array/>
 			<key>UTTypeIdentifier</key>
-			<string>io.turley.ndos-package</string>
+			<string>com.peter2.ndos-package</string>
 			<key>UTTypeTagSpecification</key>
 			<dict>
 				<key>public.filename-extension</key>
